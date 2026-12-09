@@ -1,4 +1,4 @@
-prices = {"logo": 1500, "post": 300, "brand": 8000}
+prices = {"logo": 1500, "post": 500, "brand": 8000}
 
 def get_price(service):
     return prices[service]
