@@ -1,3 +1,4 @@
 .env
 *.key
 secrets.txt
+unpaid.json
